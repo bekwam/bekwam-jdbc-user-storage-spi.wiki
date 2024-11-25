@@ -1,0 +1,15 @@
+# 1.1 Q4 2024
+
+Expanding hashing algorithms to 
+
+* SHA_256
+* SHA_384
+* SHA_512
+* SHA3_224
+* SHA3_256
+* SHA3_384
+* SHA3_512
+* PBKDF2WithHmacSHA224
+* PBKDF2WithHmacSHA256
+* PBKDF2WithHmacSHA384
+* PBKDF2WithHmacSHA512
